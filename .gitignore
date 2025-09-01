@@ -1,0 +1,22 @@
+# Ignore Maven build output
+target/
+
+# IDE configuration files
+.idea/
+*.iml
+
+# OS-specific files
+.DS_Store
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# JARs and other binaries
+*.jar
+*.war
+*.class
+
+# Allure reports
+allure-results/
+allure-report/
